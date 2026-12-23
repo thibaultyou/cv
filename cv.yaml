@@ -1,0 +1,905 @@
+# Single source of the CV: the PDFs, the web page, the Markdown copies and the
+# LinkedIn text blocks are all rendered from this file by build.mjs.
+# Every text is a {fr, en} pair. Per role, `cv` is the digest the PDF prints, each
+# line opening with a **bold lead**, and `linkedin` is the long form (LinkedIn, web
+# page, Markdown).
+
+person:
+  name: Thibault You
+  display_name: Thibault YOU
+  email: thibaultyou@gmail.com
+  location: { fr: "Paris, France", en: "Paris, France" }
+  links:
+    - label: LinkedIn
+      text: linkedin.com/in/thibault-you
+      url: https://www.linkedin.com/in/thibault-you/
+    - label: GitHub
+      text: github.com/thibaultyou
+      url: https://github.com/thibaultyou
+  headline:
+    fr: "Ingénieur Full-Stack Senior / Lead | TypeScript, React, Node.js | Agents LLM et RAG en production | AWS, GCP | Freelance"
+    en: "Senior/Lead Full-Stack Engineer | TypeScript, React, Node.js | LLM Agents & RAG in Production | AWS, GCP | Freelance"
+  job_title: { fr: "Ingénieur Full-Stack Senior / Lead", en: "Senior/Lead Full-Stack Engineer" }
+  summary:
+    fr: >-
+      Ingénieur logiciel senior/lead orienté produit et plateforme, freelance depuis 2020.
+      Ownership de bout en bout (cadrage, architecture, delivery, mise en production,
+      observabilité) sur AWS, GCP et Kubernetes. L'IA sur deux terrains : dans le produit
+      (agents LLM et RAG en production) et dans la chaîne de livraison (agents de code,
+      workflows automatisés, « dark software factory »).
+    en: >-
+      Senior/lead software engineer focused on product and platform, freelance since 2020.
+      End-to-end ownership (scoping, architecture, delivery, production, observability) on
+      AWS, GCP and Kubernetes. AI on two fronts: in the product (LLM agents and RAG in
+      production) and in the delivery pipeline (coding agents, automated workflows,
+      “dark software factory”).
+  about:
+    fr: |-
+      Ingénieur logiciel senior/lead, freelance depuis 2020. Je conçois, livre et exploite des produits web de bout en bout (cadrage, architecture, delivery, mise en production, observabilité), avec l'IA sur deux terrains : dans le produit, et dans la manière de le construire.
+
+      Signaux récents
+      • L'Oréal (en cours) : je fais évoluer la chaîne de livraison d'une plateforme de diagnostics beauté vers une « dark software factory ». Des agents IA orchestrés par des workflows GitHub automatisent tout ce qui peut l'être, le jugement reste aux humains. Skills adoptés par l'équipe, tests autonomes visant une couverture maximale (end-to-end, unitaire, intégration, performance, sécurité), objectif zéro dépendance en retard et zéro vulnérabilité ouverte.
+      • SNCF Connect & Tech : refonte d'une expérience conversationnelle (arbres déterministes → plateforme d'agents LLM + RAG). Satisfaction 13 % → >90 % sur le périmètre couvert, ~0,05 € par conversation, escalades support réduites (>10 € par appel). Plateforme multi-tenant, multi-canal, multi-provider (Bedrock, OpenAI), avec un Studio no-code pour les équipes non techniques. En parallèle, numérisation agentique de gros volumes de documents vers des bases graphes et des RAG pour la maintenance.
+      • Paylib : workflows de maintenance automatisés par LLM/agents, traitements de millions de transactions fiabilisés. 0 downtime, zéro incident, SLA 99,9 % malgré une réduction >75 % des effectifs IT.
+      • Plateforme et cloud : migrations OpenShift → Kubernetes et monolithe → microservices, IaC Terraform, CI/CD, observabilité (Datadog, Grafana), AWS serverless et multi-région.
+
+      Mode de travail
+      • Ownership et pragmatisme : simplicité avant complexité, décisions explicites, trade-offs assumés.
+      • Excellence opérationnelle : instrumentation, SLO/SLA, sécurité et RGPD by design.
+      • Qualité et transmission : tests, revues, standards d'équipe ; Scrum PSM I & II.
+
+      Stack : TypeScript (Node.js, React), Python, Kotlin/Spring ; AWS (ECS, Lambda, Bedrock), GCP, Kubernetes, PostgreSQL, Redis, Terraform, Datadog, GitHub Actions.
+
+      Freelance via CoEvolv, actuellement en mission. Ouvert aux échanges sur de futurs sujets Lead Full-Stack et IA appliquée.
+
+      Contact : message LinkedIn.
+    en: |-
+      Senior/lead software engineer, freelance since 2020. I design, ship and run web products end to end (scoping, architecture, delivery, production, observability), with AI on two fronts: in the product, and in the way the product is built.
+
+      Recent signals
+      • L'Oréal (ongoing): moving the delivery pipeline of a beauty diagnostics platform towards a “dark software factory”. AI agents orchestrated by GitHub workflows automate everything that can be automated, while judgment stays with humans. Skills adopted by the team, autonomous testing aimed at maximum coverage (end-to-end, unit, integration, performance, security), a target of zero outdated dependencies and zero open vulnerabilities.
+      • SNCF Connect & Tech: rebuilt a conversational experience (deterministic trees → LLM agents + RAG platform). Satisfaction 13% → 90%+ on the covered scope, ~€0.05 per conversation, fewer support escalations (>€10 per call). Multi-tenant, multi-channel, multi-provider platform (Bedrock, OpenAI) with a no-code Studio for non-technical teams. Alongside, agentic digitization of high document volumes into graph databases and RAG for maintenance.
+      • Paylib: maintenance workflows automated with LLMs/agents, processing of millions of transactions made reliable. Zero downtime, zero incidents, 99.9% SLA despite a >75% reduction of the IT workforce.
+      • Platform and cloud: OpenShift → Kubernetes and monolith → microservices migrations, Terraform IaC, CI/CD, observability (Datadog, Grafana), serverless and multi-region AWS.
+
+      How I work
+      • Ownership and pragmatism: simplicity before complexity, explicit decisions, trade-offs owned.
+      • Operational excellence: instrumentation, SLO/SLA, security and GDPR by design.
+      • Quality and knowledge sharing: tests, reviews, team standards; Scrum PSM I & II.
+
+      Stack: TypeScript (Node.js, React), Python, Kotlin/Spring; AWS (ECS, Lambda, Bedrock), GCP, Kubernetes, PostgreSQL, Redis, Terraform, Datadog, GitHub Actions.
+
+      Freelance through CoEvolv, currently on a mission. Open to conversations about future Lead Full-Stack and applied AI work.
+
+      Contact: LinkedIn message.
+
+experience:
+  - company: "L'Oréal"
+    location: { fr: "Île-de-France, France", en: "Île-de-France, France" }
+    contract: { fr: "Freelance · Hybride", en: "Freelance · Hybrid" }
+    roles:
+      - title: { fr: "Ingénieur full-stack senior", en: "Senior Full-Stack Engineer" }
+        start: "2026-09"
+        end: null
+        context:
+          fr: >-
+            Plateforme interne de création d'expériences de diagnostic beauté (peau, cheveux),
+            configurées par les équipes marques et pays, publiées en web components sur les
+            sites des marques du groupe.
+          en: >-
+            Internal platform for building beauty diagnostic experiences (skin, hair), configured
+            by brand and country teams and published as web components on the group's brand
+            websites.
+        cv:
+          - fr: "**Dark software factory** : fait évoluer la chaîne de livraison de l'équipe vers des agents IA orchestrés par des workflows GitHub ; tout ce qui peut être automatisé l'est, le jugement reste aux humains."
+            en: "**Dark software factory**: moving the team's delivery pipeline to AI agents orchestrated by GitHub workflows; everything that can be automated is, judgment stays with humans."
+          - fr: "**Process augmentés par l'IA** : skills adoptés par l'équipe du cadrage à la release, objectif zéro friction."
+            en: "**AI-augmented processes**: skills adopted by the team from scoping to release, for a frictionless workflow."
+          - fr: "**Tests autonomes** : vise une couverture maximale de ce qu'exige une application (end-to-end, unitaire, intégration, performance, charge, sécurité, standards), que le code vienne d'un humain ou d'un agent."
+            en: "**Autonomous testing**: aims at maximum coverage of what an application requires (end-to-end, unit, integration, performance, load, security, standards), whether the code comes from a human or an agent."
+          - fr: "**Maintenance continue** : tenue par des agents et relue par l'équipe ; objectif zéro dépendance en retard et zéro vulnérabilité ouverte, gardé par un contrôle en CI."
+            en: "**Continuous maintenance**: run by agents and reviewed by the team; a target of zero outdated dependencies and zero open vulnerabilities, enforced by a CI gate."
+          - fr: "**Produit** : expériences multilingues et multi-pays sans code par langue ; gestion des accès par rôles et périmètres."
+            en: "**Product**: multilingual, multi-country experiences with no per-language code; role- and scope-based access."
+        linkedin:
+          - fr: >-
+              Fait évoluer la chaîne de livraison de l'équipe vers une « dark software factory » :
+              des agents IA orchestrés par des workflows GitHub automatisent tout ce qui peut
+              l'être, le jugement reste aux humains de l'équipe.
+            en: >-
+              Moving the team's delivery pipeline towards a “dark software factory”: AI agents
+              orchestrated by GitHub workflows automate everything that can be automated, while
+              judgment stays with the humans on the team.
+          - fr: >-
+              Skills et process augmentés par l'IA, adoptés par l'équipe du cadrage à la release,
+              pour un workflow sans friction.
+            en: >-
+              AI-augmented skills and processes, adopted by the team from scoping to release,
+              for a frictionless workflow.
+          - fr: >-
+              Construit un dispositif de test autonome, pour une couverture maximale de tout ce
+              qu'exige une application : les parcours end-to-end d'abord, puis à terme les tests
+              unitaires, d'intégration, de performance et de charge, la recherche de failles et
+              de vulnérabilités, la cohérence technique et le respect des bonnes pratiques de
+              l'entreprise et de l'équipe. Tout ce qui peut être testé doit l'être, pour garantir
+              une qualité de production que le code vienne d'un humain ou d'un agent, et
+              déléguer davantage aux IA.
+            en: >-
+              Building an autonomous testing system for maximum coverage of everything an
+              application requires: end-to-end journeys first, then over time unit, integration,
+              performance and load tests, flaw and vulnerability detection, technical consistency
+              and compliance with company and team best practices. Everything that can be tested
+              should be, to guarantee production quality whether the code comes from a human or
+              an agent, and to delegate more to AI.
+          - fr: >-
+              Maintenance tenue en continu par des agents et relue par l'équipe, avec pour
+              objectif zéro dépendance en retard et zéro vulnérabilité ouverte, gardé par un
+              contrôle en CI.
+            en: >-
+              Continuous maintenance run by agents and reviewed by the team, targeting zero
+              outdated dependencies and zero open vulnerabilities, enforced by a CI gate.
+          - fr: >-
+              Produit : expériences multilingues et multi-pays de bout en bout, sans code par
+              langue ; administration des utilisateurs par rôles et périmètres.
+            en: >-
+              Product: multilingual, multi-country experiences end to end, with no per-language
+              code; user administration by roles and scopes.
+          - fr: >-
+              Documentation technique et guide produit versionnés avec le code, lisibles par
+              l'équipe comme par les agents.
+            en: >-
+              Technical documentation and product guide versioned with the code, readable by
+              the team and by agents alike.
+        tech:
+          fr: "TypeScript, Node.js, React, GraphQL, PostgreSQL, Redis, GCP, GitHub Actions, Playwright, agents IA"
+          en: "TypeScript, Node.js, React, GraphQL, PostgreSQL, Redis, GCP, GitHub Actions, Playwright, AI agents"
+
+  - company: "SNCF Connect & Tech"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "Freelance · Hybride", en: "Freelance · Hybrid" }
+    roles:
+      - title: { fr: "Ingénieur logiciel lead full-stack", en: "Lead Full-Stack Engineer" }
+        start: "2025-07"
+        end: "2026-08"
+        cv:
+          - fr: "**Agents LLM + RAG** : remplacé des parcours conversationnels déterministes (centaines de branches) par moins de 5 agents ; complexité fortement réduite, itérations accélérées."
+            en: "**LLM agents + RAG**: replaced deterministic conversational flows (hundreds of branches) with fewer than 5 agents; far less complexity, faster iterations."
+          - fr: "**Impact produit** : satisfaction 13 % → >90 % (périmètre couvert) ; escalades support réduites (coût >10 € par appel), coût cible de 0,05 € par conversation."
+            en: "**Product impact**: satisfaction 13% → 90%+ (covered scope); fewer support escalations (cost >€10/call), target cost of €0.05/conversation."
+          - fr: "**Plateforme multi-tenant** : web et mobile, multi-fournisseur (OpenAI / AWS Bedrock), routage multi-modèle."
+            en: "**Multi-tenant platform**: web and mobile, multi-provider (OpenAI / AWS Bedrock), multi-model routing."
+          - fr: "**Connecteurs** : couche d'outils standardisée vers les services SNCF (trafic, billettique, itinéraires, échanges, remboursements), réutilisable et extensible."
+            en: "**Connectors**: standardized layer of tools to SNCF services (traffic, ticketing, itineraries, exchanges/refunds), reusable and extensible."
+          - fr: "**Administration et qualité** : configuration par des équipes non techniques, monitoring/métriques et évaluation (jeux de tests, simulation, chemins critiques, garde-fous)."
+            en: "**Admin and quality**: configuration by non-technical teams, monitoring/metrics and evaluation (test sets, simulation, critical paths, guardrails)."
+          - fr: "**Production** : Kubernetes/ECS, IaC Terraform, CI/CD, Datadog, rate limiting, montée en charge."
+            en: "**Production**: Kubernetes/ECS, Terraform IaC, CI/CD, Datadog, rate limiting, scaling."
+          - fr: "**RAG documentaire** : numérisation agentique de gros volumes de documents (schémas, pièces, illustrations compris), extraction vérifiée sans perte, vers bases graphes et RAG pour la maintenance."
+            en: "**Document RAG**: agentic digitization of high document volumes (diagrams, parts and illustrations included), extraction checked as lossless, into graph databases and RAG for maintenance."
+        linkedin:
+          - fr: >-
+              Refonte de l'expérience conversationnelle client : remplacement d'un moteur
+              déterministe (centaines de branches codées en dur) par une plateforme d'agents
+              LLM + RAG. Même périmètre couvert avec moins de 5 agents : satisfaction
+              13 % → >90 %, escalades support réduites (>10 € / appel), coût ~0,05 € /
+              conversation.
+            en: >-
+              Rebuilt the customer conversational experience: replaced a deterministic engine
+              (hundreds of hard-coded branches) with an LLM agents + RAG platform. Same scope
+              covered with fewer than 5 agents: satisfaction 13% → 90%+, fewer support
+              escalations (>€10 per call), ~€0.05 per conversation.
+          - fr: >-
+              Conception et mise en production d'une plateforme d'IA conversationnelle
+              multi-tenant, multi-canal (web, mobile), agnostique au provider et au modèle
+              (AWS Bedrock, OpenAI, voix), avec routage multi-modèles et prompts mis à jour à
+              chaud.
+            en: >-
+              Designed and shipped a multi-tenant, multi-channel (web, mobile) conversational AI
+              platform, provider- and model-agnostic (AWS Bedrock, OpenAI, voice), with
+              multi-model routing and hot-reloaded prompts.
+          - fr: >-
+              Développement d'un Studio no-code permettant aux équipes non techniques de mettre
+              en production leurs propres bots (agents, outils, workflows) ; itération réduite
+              de plusieurs jours à quelques minutes.
+            en: >-
+              Built a no-code Studio that lets non-technical teams ship their own bots (agents,
+              tools, workflows); iteration cut from several days to a few minutes.
+          - fr: >-
+              Architecture d'expériences riches au-delà du chatbot : composants graphiques
+              interactifs (cartes, fiches, formulaires) et bridge bidirectionnel pilotant
+              l'application hôte en temps réel ; widget embarquable (web component) intégrable
+              sur tout site.
+            en: >-
+              Architected rich experiences beyond the chatbot: interactive UI components (cards,
+              detail sheets, forms) and a bidirectional bridge driving the host application in
+              real time; embeddable widget (web component) for any website.
+          - fr: >-
+              Abstraction de la logique métier en connecteurs réutilisables vers les systèmes
+              SNCF (billetterie, remboursements, info-trafic temps réel, itinéraires, données
+              client) pour un déploiement multi-clients.
+            en: >-
+              Abstracted business logic into reusable connectors to SNCF systems (ticketing,
+              refunds, real-time traffic information, itineraries, customer data) for
+              multi-client rollout.
+          - fr: >-
+              Pipeline qualité & sécurité (conversations synthétiques, LLM-as-judge, scanner
+              red-team) et exploitation en production : multi-instances, Kubernetes/ECS,
+              Infrastructure as Code, observabilité Datadog.
+            en: >-
+              Quality and safety pipeline (synthetic conversations, LLM-as-judge, red-team
+              scanner) and production operations: multi-instance, Kubernetes/ECS,
+              Infrastructure as Code, Datadog observability.
+          - fr: >-
+              Mission annexe : numérisation de gros volumes de documents de presque toute
+              nature, vers bases graphes et RAG pour la maintenance. Un process agentique
+              vérifie que l'extraction est sans perte, l'enrichit d'index et d'un langage
+              normalisé pour la recherche, et exploite schémas, pièces et illustrations,
+              jusque-là inaccessibles. Objectif : une base documentaire vivante, interrogée au
+              quotidien en IA conversationnelle.
+            en: >-
+              Side mission: digitizing high volumes of documents of almost any kind into graph
+              databases and RAG for maintenance. An agentic process checks that extraction is
+              lossless, enriches it with indexes and a normalized vocabulary for search, and
+              reads diagrams, parts and illustrations, previously out of reach. The aim: a
+              living document base, queried daily through conversational AI.
+        tech:
+          fr: "TypeScript, Node.js, React, AWS (Bedrock, ECS, DynamoDB), OpenAI, Kubernetes, Redis, Datadog, RAG, bases graphes, Agents LLM, MCP, CI/CD, IaC, RGPD"
+          en: "TypeScript, Node.js, React, AWS (Bedrock, ECS, DynamoDB), OpenAI, Kubernetes, Redis, Datadog, RAG, graph databases, LLM agents, MCP, CI/CD, IaC, GDPR"
+
+  - company: "Paylib"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "Freelance · Hybride", en: "Freelance · Hybrid" }
+    roles:
+      - title: { fr: "Ingénieur data & IA", en: "Data & AI Engineer" }
+        start: "2024-04"
+        end: "2025-05"
+        cv:
+          - fr: "**Automatisation par IA** : workflows internes de maintenance et de mise à jour via LLM + agents (LangChain), exécution standardisée et traçable."
+            en: "**AI automation**: internal maintenance and update workflows run by LLMs + agents (LangChain), with standardized, traceable execution."
+          - fr: "**Continuité de service** : zéro downtime, zéro incident, SLA 99,9 % dans un contexte de réduction IT >75 %."
+            en: "**Service continuity**: zero downtime, zero incidents, 99.9% SLA through a >75% IT reduction."
+          - fr: "**Pipelines de données** : ETL Python/SQL fiabilisés sur des millions de transactions (règles de qualité, validations, durcissement opérationnel)."
+            en: "**Data pipelines**: Python/SQL ETL made reliable over millions of transactions (quality rules, validations, operational hardening)."
+          - fr: "**RGPD et reporting** : conformité côté données (gouvernance, accès, pratiques de traitement) ; reporting décisionnel à partir des flux transactionnels."
+            en: "**GDPR and reporting**: data-side compliance (governance, access, processing practices); decision reporting from transaction flows."
+        linkedin:
+          - fr: >-
+              Industrialisation de l'IA dans les workflows internes : utilisation de LLM +
+              agents pour automatiser la maintenance et la mise à jour du code, en transformant
+              des processus manuels en pipelines reproductibles.
+            en: >-
+              Industrialized AI in internal workflows: LLMs + agents automate code maintenance
+              and updates, turning manual processes into reproducible pipelines.
+          - fr: >-
+              Maintenu la continuité de service pendant une réduction >75 % des effectifs IT :
+              zéro downtime, zéro incident, SLA 99,9 %.
+            en: >-
+              Kept service running through a >75% reduction of the IT workforce: zero downtime,
+              zero incidents, 99.9% SLA.
+          - fr: >-
+              Fiabilisé des traitements de millions de transactions financières et de données
+              utilisateurs : durcissement des pipelines, contrôles qualité et sécurisation des
+              flux.
+            en: >-
+              Made the processing of millions of financial transactions and user data reliable:
+              pipeline hardening, quality controls and secured data flows.
+          - fr: >-
+              Conformité RGPD : participation à la mise en conformité et au renforcement de la
+              sécurité des données (gouvernance, accès, pratiques de traitement).
+            en: >-
+              GDPR compliance: contributed to compliance work and to stronger data security
+              (governance, access, processing practices).
+          - fr: >-
+              Optimisé des pipelines ETL Python (performance et fiabilité) et produit des
+              analyses/reportings récurrents pour la prise de décision.
+            en: >-
+              Optimized Python ETL pipelines (performance and reliability) and delivered
+              recurring analyses and reports for decision-making.
+          - fr: >-
+              Modernisé la stack Python et la CI/CD ; formation de l'équipe au prompt
+              engineering pour augmenter la productivité.
+            en: >-
+              Modernized the Python stack and CI/CD; trained the team in prompt engineering to
+              raise productivity.
+          - fr: >-
+              Contribué à la préparation de la transition vers Wero (EPI) tout en assurant la
+              continuité des services Paylib.
+            en: >-
+              Helped prepare the transition to Wero (EPI) while keeping Paylib services running.
+        tech:
+          fr: "Python, SQL, ETL, LangChain, LLM/agents, CI/CD, data quality, RGPD"
+          en: "Python, SQL, ETL, LangChain, LLM/agents, CI/CD, data quality, GDPR"
+
+      - title: { fr: "Ingénieur plateforme / cloud", en: "Cloud / Platform Engineer" }
+        start: "2024-01"
+        end: "2024-03"
+        cv:
+          - fr: "**Migration OpenShift → Kubernetes** : déploiements standardisés (Docker, GitLab CI/CD) et pratiques de run (ressources, autoscaling)."
+            en: "**OpenShift → Kubernetes migration**: standardized deployments (Docker, GitLab CI/CD) and run practices (resources, autoscaling)."
+          - fr: "**Observabilité** : dashboards/alerting Grafana et logs Kibana, pour accélérer détection et résolution."
+            en: "**Observability**: Grafana dashboards/alerting and Kibana logs, for faster detection and resolution."
+          - fr: "**Coûts** : briques payantes remplacées par des alternatives open source, à niveau de service constant."
+            en: "**Costs**: paid components replaced with open-source alternatives at the same service level."
+        linkedin:
+          - fr: >-
+              Piloté la migration de workloads OpenShift → Kubernetes, avec standardisation des
+              déploiements et amélioration de la mise à l'échelle (capacity planning, allocation
+              de ressources).
+            en: >-
+              Led the migration of workloads from OpenShift to Kubernetes, standardizing
+              deployments and improving scaling (capacity planning, resource allocation).
+          - fr: >-
+              Optimisé l'utilisation des ressources (requests/limits, autoscaling) pour
+              stabiliser les environnements et réduire la charge d'exploitation.
+            en: >-
+              Optimized resource usage (requests/limits, autoscaling) to stabilize environments
+              and reduce the operational load.
+          - fr: >-
+              Réduit les coûts en remplaçant des services managés/payants par des alternatives
+              open source, tout en maintenant un niveau de service équivalent.
+            en: >-
+              Cut costs by replacing managed/paid services with open-source alternatives while
+              keeping an equivalent service level.
+          - fr: >-
+              Renforcé l'exploitation via monitoring : création de dashboards Grafana et mise en
+              place d'un système d'alerting pour accélérer la détection et la résolution des
+              anomalies.
+            en: >-
+              Strengthened operations through monitoring: Grafana dashboards and an alerting
+              system to speed up detection and resolution of anomalies.
+          - fr: >-
+              Mis en place et amélioré des services d'orchestration et l'outillage plateforme
+              pour une gestion plus fiable des applications.
+            en: >-
+              Set up and improved orchestration services and platform tooling for more reliable
+              application management.
+          - fr: >-
+              Modernisé les pipelines GitLab CI/CD (fiabilité des builds, déploiements
+              reproductibles, automatisation).
+            en: >-
+              Modernized the GitLab CI/CD pipelines (build reliability, reproducible
+              deployments, automation).
+        tech:
+          fr: "Kubernetes, Docker, GitLab CI/CD, Grafana, Kibana"
+          en: "Kubernetes, Docker, GitLab CI/CD, Grafana, Kibana"
+
+      - title: { fr: "Ingénieur logiciel full-stack", en: "Full-Stack Software Engineer" }
+        start: "2022-01"
+        end: "2023-12"
+        cv:
+          - fr: "**Services critiques** : microservices Kotlin/Spring (paiement instantané, KYC, prévention de la fraude)."
+            en: "**Critical services**: Kotlin/Spring microservices for instant payment, KYC and fraud prevention."
+          - fr: "**Architecture hexagonale** : introduite (ports/adapters) pour la testabilité, la séparation des responsabilités et la maintenabilité long terme."
+            en: "**Hexagonal architecture**: ports/adapters introduced for testability, separation of concerns, maintainability."
+          - fr: "**Asynchrone et données** : workflows RabbitMQ ; schémas PostgreSQL (migrations, compatibilité)."
+            en: "**Async and data**: RabbitMQ workflows; PostgreSQL schemas (migrations, compatibility)."
+          - fr: "**Front** : React/TypeScript, design system (Atomic Design), refactoring ciblé, librairies partagées."
+            en: "**Front end**: React/TypeScript, design system (Atomic Design), targeted refactoring, shared libraries."
+          - fr: "**Fiabilité et sécurité** : TDD/BDD, revue/pairing, rate limiting, circuit breaker ; anti-fraude (contrôles liés à la réattribution de numéros)."
+            en: "**Reliability and security**: TDD/BDD, review/pairing, rate limiting, circuit breaker; anti-fraud checks tied to phone number reassignment."
+        linkedin:
+          - fr: >-
+              Conçu et développé des services backend en Kotlin/Spring dans un environnement
+              microservices, sur des périmètres critiques : paiement instantané, KYC banques et
+              prévention fraude.
+            en: >-
+              Designed and built backend services in Kotlin/Spring in a microservices
+              environment, on critical scopes: instant payment, bank KYC and fraud prevention.
+          - fr: >-
+              Mis en place une architecture hexagonale (ports/adapters) pour améliorer la
+              séparation des responsabilités, la testabilité et l'évolutivité.
+            en: >-
+              Introduced a hexagonal architecture (ports/adapters) to improve separation of
+              concerns, testability and evolvability.
+          - fr: >-
+              Intégré RabbitMQ pour la communication inter-services et les traitements
+              asynchrones ; structuré la gestion des données et l'évolution des schémas
+              PostgreSQL.
+            en: >-
+              Integrated RabbitMQ for inter-service communication and asynchronous processing;
+              structured data management and PostgreSQL schema evolution.
+          - fr: >-
+              Développé des interfaces web en React + TypeScript et structuré le design system
+              via Atomic Design (composants modulaires, réutilisables).
+            en: >-
+              Built web interfaces in React + TypeScript and structured the design system with
+              Atomic Design (modular, reusable components).
+          - fr: >-
+              Réduit la complexité via refactoring ciblé ; créé des librairies partagées pour
+              dédupliquer le code entre microservices et simplifier les flux de données.
+            en: >-
+              Reduced complexity through targeted refactoring; created shared libraries to
+              deduplicate code across microservices and simplify data flows.
+          - fr: >-
+              Renforcé la fiabilité et la sécurité : protections (circuit breaker, rate
+              limiting), pratiques de qualité (reviews, pair programming, TDD/BDD) et mécanismes
+              anti-fraude liés à la réattribution de numéros (invalidation/contrôle d'annuaires
+              téléphoniques).
+            en: >-
+              Strengthened reliability and security: protections (circuit breaker, rate
+              limiting), quality practices (reviews, pair programming, TDD/BDD) and anti-fraud
+              mechanisms tied to phone number reassignment (directory invalidation/checks).
+        tech:
+          fr: "Kotlin, Spring, TypeScript, React, RabbitMQ, PostgreSQL, microservices, TDD/BDD"
+          en: "Kotlin, Spring, TypeScript, React, RabbitMQ, PostgreSQL, microservices, TDD/BDD"
+
+  - company: "Allianz Trade (Euler Hermes)"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "Freelance · Hybride", en: "Freelance · Hybrid" }
+    roles:
+      - title: { fr: "Ingénieur backend", en: "Backend Software Engineer" }
+        start: "2020-06"
+        end: "2021-12"
+        cv:
+          - fr: "**APIs** : services TypeScript (NestJS) avec exigences de traçabilité ; pipeline tests + revues + CI/CD."
+            en: "**APIs**: TypeScript services (NestJS) with traceability requirements; tests + reviews + CI/CD pipeline."
+          - fr: "**Intégrations** : systèmes tiers (ex. Salesforce), avec mapping de données, gestion d'erreurs et échanges authentifiés."
+            en: "**Integrations**: third-party systems (e.g. Salesforce): data mapping, error handling, authenticated exchanges."
+          - fr: "**Serverless et latence** : composants AWS Lambda ; latence optimisée via CloudFront edge caching."
+            en: "**Serverless and latency**: AWS Lambda components; latency optimized with CloudFront edge caching."
+          - fr: "**Résilience multi-région** : IaC Terraform ; contribution au chantier AWS FR/DE, bascule en quelques heures."
+            en: "**Multi-region resilience**: Terraform IaC; contributed to the AWS FR/DE program, failover within hours."
+        linkedin:
+          - fr: >-
+              Conçu et développé des services backend pour le SI assurance en TypeScript/Node.js
+              (NestJS), avec focus sur la maintenabilité et l'évolution du domaine.
+            en: >-
+              Designed and built backend services for the insurance information system in
+              TypeScript/Node.js (NestJS), with a focus on maintainability and domain evolution.
+          - fr: >-
+              Implémenté des APIs pour la gestion des polices d'assurance et des parcours
+              associés, avec exigences de robustesse et de traçabilité.
+            en: >-
+              Implemented APIs for insurance policy management and related journeys, with
+              robustness and traceability requirements.
+          - fr: >-
+              Réalisé des intégrations avec des systèmes tiers (ex. Salesforce) en normalisant
+              les payloads et en sécurisant les échanges entre systèmes hétérogènes.
+            en: >-
+              Delivered integrations with third-party systems (e.g. Salesforce), normalizing
+              payloads and securing exchanges between heterogeneous systems.
+          - fr: >-
+              Conçu des composants serverless AWS Lambda et optimisé la performance via
+              CloudFront (caching/edge), réduisant fortement la latence des APIs et la charge
+              backend.
+            en: >-
+              Designed serverless AWS Lambda components and optimized performance with
+              CloudFront (edge caching), sharply reducing API latency and backend load.
+          - fr: >-
+              Industrialisé l'exploitation : Terraform (IaC), pipelines CI/CD et optimisation
+              des ressources AWS (coût, capacité, déploiements reproductibles).
+            en: >-
+              Industrialized operations: Terraform (IaC), CI/CD pipelines and AWS resource
+              optimization (cost, capacity, reproducible deployments).
+          - fr: >-
+              Contribué à un chantier de fiabilisation multi-région AWS (France/Allemagne)
+              permettant une bascule de l'infrastructure en quelques heures et renforçant la
+              continuité d'activité.
+            en: >-
+              Contributed to a multi-region AWS reliability program (France/Germany) enabling
+              infrastructure failover within hours and stronger business continuity.
+        tech:
+          fr: "TypeScript, Node.js, NestJS, AWS (Lambda, CloudFront), Terraform, CI/CD, caching, intégrations"
+          en: "TypeScript, Node.js, NestJS, AWS (Lambda, CloudFront), Terraform, CI/CD, caching, integrations"
+
+  - company: "Paylib"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "CDI · Sur site", en: "Full-time · On-site" }
+    roles:
+      - title: { fr: "Ingénieur logiciel full-stack", en: "Full-Stack Software Engineer" }
+        start: "2019-10"
+        end: "2020-05"
+        cv:
+          - fr: "**Produit web** : React/TypeScript (architecture front, patterns, outillage) et services backend Java/Spring."
+            en: "**Web product**: React/TypeScript (front-end architecture, patterns, tooling) and Java/Spring backend services."
+          - fr: "**Asynchrone et qualité** : messagerie Kafka ; revues, pairing et pratiques orientées test."
+            en: "**Async and quality**: Kafka messaging; reviews, pairing and test-oriented practices."
+          - fr: "**Transmission** : sessions de montée en compétence front (workshops, coding dojos)."
+            en: "**Knowledge sharing**: front-end upskilling sessions (workshops, coding dojos)."
+        linkedin:
+          - fr: >-
+              Conçu des interfaces web en React + TypeScript et mis en place une gestion d'état
+              avancée adaptée aux besoins produit.
+            en: >-
+              Designed web interfaces in React + TypeScript and set up advanced state management
+              suited to product needs.
+          - fr: >-
+              Défini l'architecture front-end et la stack technique (standards, patterns,
+              outillage) pour fiabiliser le delivery et la maintenabilité.
+            en: >-
+              Defined the front-end architecture and technical stack (standards, patterns,
+              tooling) for reliable delivery and maintainability.
+          - fr: >-
+              Développé des services backend en Java/Spring, orientés robustesse et évolutivité.
+            en: >-
+              Built backend services in Java/Spring, focused on robustness and scalability.
+          - fr: >-
+              Implémenté une couche de messagerie / eventing (Kafka) pour la communication
+              inter-services et les traitements asynchrones.
+            en: >-
+              Implemented a messaging/eventing layer (Kafka) for inter-service communication and
+              asynchronous processing.
+          - fr: >-
+              Renforcé la qualité et la fiabilité : pratiques orientées tests, revues de code et
+              pair programming ; optimisation continue performance/sécurité des échanges
+              inter-services.
+            en: >-
+              Strengthened quality and reliability: test-oriented practices, code reviews and
+              pair programming; continuous performance/security optimization of inter-service
+              exchanges.
+          - fr: >-
+              Porté la montée en compétences de l'équipe côté front : promotion des bonnes
+              pratiques, organisation d'ateliers et de coding dojos.
+            en: >-
+              Drove the team's front-end upskilling: promoted good practices, organized
+              workshops and coding dojos.
+        tech:
+          fr: "TypeScript, React, Java, Spring, Kafka, testing, microservices/event-driven"
+          en: "TypeScript, React, Java, Spring, Kafka, testing, microservices/event-driven"
+
+  - company: "Kering"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "CDI · Sur site", en: "Full-time · On-site" }
+    roles:
+      - title: { fr: "Ingénieur logiciel backend / plateforme", en: "Backend Software Engineer" }
+        start: "2019-05"
+        end: "2019-09"
+        cv:
+          - fr: "**E-commerce** : services Node.js/TypeScript des parcours achat/vente, sous contraintes de performance et sécurité."
+            en: "**E-commerce**: Node.js/TypeScript services for buy/sell journeys, under performance and security constraints."
+          - fr: "**Monolithe → microservices** : conteneurs Docker sur AWS ECS, allocation des ressources optimisée."
+            en: "**Monolith → microservices**: Docker containers on AWS ECS, optimized resource allocation."
+          - fr: "**Qualité** : build/deploy standardisé (Packer, Terraform), tests fonctionnels et de performance, revue, pairing."
+            en: "**Quality**: standardized build/deploy (Packer, Terraform), functional and performance tests, review, pairing."
+        linkedin:
+          - fr: >-
+              Conçu et développé des services web en Node.js/TypeScript au cœur du nœud
+              achats/ventes des sites e-commerce des marques Kering, avec focus performance et
+              sécurité.
+            en: >-
+              Designed and built web services in Node.js/TypeScript at the heart of the buy/sell
+              hub of the Kering brands' e-commerce sites, with a focus on performance and
+              security.
+          - fr: >-
+              Contribué à la migration monolithe → microservices : stratégie de découpage et
+              modernisation progressive des services alignées aux contraintes métier.
+            en: >-
+              Contributed to the monolith → microservices migration: decomposition strategy and
+              progressive service modernization aligned with business constraints.
+          - fr: >-
+              Containerisé les services avec Docker et déployé sur AWS ECS, en optimisant
+              l'allocation de ressources et la mise à l'échelle.
+            en: >-
+              Containerized services with Docker and deployed them on AWS ECS, optimizing
+              resource allocation and scaling.
+          - fr: >-
+              Mis en place et renforcé un middleware API Gateway et la mutualisation des flux
+              (standardisation des échanges, points de contrôle, cohérence inter-services).
+            en: >-
+              Set up and strengthened an API Gateway middleware and shared flows (standardized
+              exchanges, control points, inter-service consistency).
+          - fr: >-
+              Standardisé la chaîne de build/déploiement via Packer (images) et Terraform (IaC)
+              pour des déploiements reproductibles et une maintenance simplifiée.
+            en: >-
+              Standardized the build/deployment chain with Packer (images) and Terraform (IaC)
+              for reproducible deployments and simpler maintenance.
+          - fr: >-
+              Renforcé la qualité et l'exploitabilité : tests fonctionnels automatisés, tests de
+              performance, pratiques d'équipe (pair programming, code reviews) et animation
+              d'ateliers AWS.
+            en: >-
+              Strengthened quality and operability: automated functional tests, performance
+              tests, team practices (pair programming, code reviews) and AWS workshops.
+        tech:
+          fr: "TypeScript, Node.js, Docker, AWS ECS, Terraform, Packer, API Gateway, microservices, tests de performance"
+          en: "TypeScript, Node.js, Docker, AWS ECS, Terraform, Packer, API Gateway, microservices, performance testing"
+
+  - company: "Société Générale"
+    location: { fr: "Fontenay-sous-Bois, France", en: "Fontenay-sous-Bois, France" }
+    contract: { fr: "CDI · Sur site", en: "Full-time · On-site" }
+    roles:
+      - title: { fr: "Ingénieur R&D full-stack (IA appliquée)", en: "R&D Full-Stack Engineer (Applied AI)" }
+        start: "2018-08"
+        end: "2019-05"
+        cv:
+          - fr: "**Prototypes** : full-stack React + Python/Flask, avec visualisations Three.js."
+            en: "**Prototypes**: full-stack React + Python/Flask, with Three.js visualizations."
+          - fr: "**IA appliquée** : OCR, traduction, speech-to-text, vision (visages, objets) ; du POC aux briques exploitables."
+            en: "**Applied AI**: OCR, translation, speech-to-text, face/object recognition; from POC to operable components."
+          - fr: "**Équipe** : participé à la montée en puissance (1 → 10 en 10 mois) et à la mise en place d'une ferme GPU on-prem."
+            en: "**Team**: took part in growing the team (1 → 10 in 10 months) and in setting up an on-prem GPU farm."
+        linkedin:
+          - fr: >-
+              Conçu des prototypes web full-stack pour des utilisateurs internes groupe : front
+              React/JavaScript (incl. visualisations 3D via Three.js) et back Python/Flask pour
+              des démonstrateurs interactifs.
+            en: >-
+              Designed full-stack web prototypes for internal group users: React/JavaScript
+              front end (incl. 3D visualizations with Three.js) and Python/Flask back end for
+              interactive demonstrators.
+          - fr: >-
+              Livré des cas d'usage IA combinant plusieurs services cognitifs : OCR, traduction,
+              transcription vocale, reconnaissance faciale et reconnaissance d'objets, avec une
+              intégration orientée produit.
+            en: >-
+              Delivered AI use cases combining several cognitive services: OCR, translation,
+              speech transcription, face recognition and object recognition, with
+              product-oriented integration.
+          - fr: >-
+              Conçu une architecture de prototypes pour chaîner ces briques (orchestration,
+              intégrations chatbot) afin d'accélérer l'itération et la validation métier.
+            en: >-
+              Designed a prototype architecture to chain these building blocks (orchestration,
+              chatbot integrations) to speed up iteration and business validation.
+          - fr: >-
+              Contribué à l'industrialisation de briques IA (chatbots, transcription, OCR) :
+              passage du POC vers des composants réutilisables et opérables par les équipes.
+            en: >-
+              Contributed to industrializing AI building blocks (chatbots, transcription, OCR):
+              from POC to reusable components teams can operate.
+          - fr: >-
+              Piloté des projets de l'idéation à la mise en production de prototypes (cadrage,
+              priorisation, delivery), avec coordination multi-interlocuteurs.
+            en: >-
+              Led projects from ideation to prototype production (scoping, prioritization,
+              delivery), coordinating multiple stakeholders.
+          - fr: >-
+              Fait croître l'équipe de 1 à 10 en 10 mois (recrutement, onboarding, formation) et
+              mis en place une ferme GPU on-prem pour les besoins Deep Learning ; animation
+              d'ateliers et pratiques de qualité (peer reviews, pair programming).
+            en: >-
+              Grew the team from 1 to 10 in 10 months (hiring, onboarding, training) and set up
+              an on-prem GPU farm for Deep Learning needs; ran workshops and quality practices
+              (peer reviews, pair programming).
+        tech:
+          fr: "Python (Flask), JavaScript, React, Three.js, IA appliquée (OCR/ASR/NLP/CV), chatbots, GPU on-prem"
+          en: "Python (Flask), JavaScript, React, Three.js, applied AI (OCR/ASR/NLP/CV), chatbots, on-prem GPU"
+
+      - title: { fr: "Ingénieur logiciel full-stack (robotique)", en: "Full-Stack Software Engineer (Robotics)" }
+        start: "2017-11"
+        end: "2018-08"
+        cv:
+          - fr: "**Interface homme-robot** : UI React/Node.js (LoopBack) temps réel, multilingue, avec intégration Dialogflow."
+            en: "**Human-robot interface**: real-time React/Node.js (LoopBack) UI, multilingual, with Dialogflow integration."
+          - fr: "**Sécurité terrain** : protection MITM via Raspberry Pi ; stabilité des performances."
+            en: "**Field security**: MITM protection with a Raspberry Pi; performance stability."
+        linkedin:
+          - fr: >-
+              Développé une interface d'interaction robotique en React/JavaScript, adaptée aux
+              parcours temps réel homme-robot.
+            en: >-
+              Built a robot interaction interface in React/JavaScript, suited to real-time
+              human-robot journeys.
+          - fr: >-
+              Implémenté un changement de langue en temps réel (adaptation automatique à la
+              langue de l'interlocuteur) et structuré une stack front dédiée aux usages
+              robotique.
+            en: >-
+              Implemented real-time language switching (automatic adaptation to the speaker's
+              language) and structured a front-end stack dedicated to robotics use cases.
+          - fr: >-
+              Développé des services backend en Node.js (LoopBack) et Python pour
+              l'orchestration des parcours conversationnels et des intégrations internes.
+            en: >-
+              Built backend services in Node.js (LoopBack) and Python to orchestrate
+              conversational journeys and internal integrations.
+          - fr: >-
+              Intégré Dialogflow pour construire les agents conversationnels et modernisé les
+              composants IA internes afin d'améliorer la qualité de dialogue.
+            en: >-
+              Integrated Dialogflow to build the conversational agents and modernized internal
+              AI components to improve dialogue quality.
+          - fr: >-
+              Déployé des cas d'usage terrain : accueil en agence (orientation, prise de RDV,
+              support), accueil bâtiment client, événements internes et support IT interne
+              (tickets, réservation de créneaux SAV).
+            en: >-
+              Deployed field use cases: branch reception (orientation, appointment booking,
+              support), client building reception, internal events and internal IT support
+              (tickets, service slot booking).
+          - fr: >-
+              Renforcé sécurité et fiabilité : protections contre les attaques
+              man-in-the-middle via Raspberry Pi et optimisations de performance pour stabiliser
+              les systèmes.
+            en: >-
+              Strengthened security and reliability: protection against man-in-the-middle
+              attacks with a Raspberry Pi and performance optimizations to stabilize the
+              systems.
+        tech:
+          fr: "JavaScript, React, Node.js (LoopBack), Python, Dialogflow, Raspberry Pi, sécurité, UX conversationnelle"
+          en: "JavaScript, React, Node.js (LoopBack), Python, Dialogflow, Raspberry Pi, security, conversational UX"
+
+# LinkedIn-only entries: not printed on the PDF.
+linkedin_only:
+  - company: "CoEvolv"
+    location: { fr: "Île-de-France, France", en: "Île-de-France, France" }
+    contract: { fr: "Freelance", en: "Freelance" }
+    roles:
+      - title:
+          fr: "Fondateur & ingénieur logiciel indépendant (Full-Stack, IA, Cloud)"
+          en: "Founder & Independent Software Engineer (Full-Stack, AI, Cloud)"
+        start: "2020-05"
+        end: null
+        linkedin:
+          - fr: >-
+              Structure de mes missions freelance : accompagnement d'équipes produit et
+              plateforme sur la conception, la livraison et l'industrialisation de systèmes web
+              (TypeScript, Python, AWS, GCP) et l'intégration de l'IA (agents LLM, RAG).
+            en: >-
+              The company behind my freelance missions: helping product and platform teams
+              design, ship and industrialize web systems (TypeScript, Python, AWS, GCP) and
+              integrate AI (LLM agents, RAG).
+          - fr: >-
+              Prise en charge de bout en bout : cadrage technique, architecture, développement,
+              mise en production et amélioration continue.
+            en: >-
+              End-to-end ownership: technical scoping, architecture, development, production and
+              continuous improvement.
+          - fr: >-
+              Les missions sont détaillées par client dans les entrées de ce profil.
+            en: >-
+              Missions are detailed per client in the entries of this profile.
+        tech: { fr: "", en: "" }
+
+  - company: "ESIEE Paris"
+    location: { fr: "Champs-sur-Marne, France", en: "Champs-sur-Marne, France" }
+    contract: { fr: "Temps partiel · Sur site", en: "Part-time · On-site" }
+    roles:
+      - title:
+          fr: "Chargé de cours (génie logiciel & delivery)"
+          en: "Adjunct Lecturer (Software Engineering & Delivery)"
+        start: "2019-03"
+        end: "2019-04"
+        linkedin:
+          - fr: >-
+              Conçu et animé des cours de gestion de projets informatiques pour 15 étudiants,
+              couvrant l'ensemble du cycle de vie (cadrage, exécution, livraison, amélioration
+              continue).
+            en: >-
+              Designed and taught IT project management courses for 15 students, covering the
+              whole lifecycle (scoping, execution, delivery, continuous improvement).
+          - fr: >-
+              Formé aux méthodologies Agile / Scrum / Lean et aux pratiques d'exécution
+              (priorisation, rituels, gestion des risques, communication).
+            en: >-
+              Taught Agile / Scrum / Lean methodologies and execution practices
+              (prioritization, rituals, risk management, communication).
+          - fr: >-
+              Introduit les principes de Software Craftsmanship (qualité, discipline
+              d'ingénierie, responsabilité du code).
+            en: >-
+              Introduced Software Craftsmanship principles (quality, engineering discipline,
+              code ownership).
+          - fr: >-
+              Enseigné des pratiques modernes de delivery : Docker, CI/CD et principes DevOps
+              (collaboration dev/ops, automatisation).
+            en: >-
+              Taught modern delivery practices: Docker, CI/CD and DevOps principles (dev/ops
+              collaboration, automation).
+        tech:
+          fr: "Agile, Scrum, Lean, Software Craftsmanship, Docker, CI/CD, DevOps"
+          en: "Agile, Scrum, Lean, Software Craftsmanship, Docker, CI/CD, DevOps"
+
+# LinkedIn Projects section. No repository link by choice.
+linkedin_projects:
+  - name:
+      fr: "Systèmes de trading algorithmique (projet personnel)"
+      en: "Algorithmic Trading Systems (side project)"
+    start: "2020-03"
+    end: null
+    description:
+      fr: |-
+        Conception et exploitation de stratégies de trading sur indices et crypto, avec une gestion du risque structurée (exposition, sizing, contrôle des pertes).
+        Automatisation de l'exécution par des services Node.js/NestJS et des outils Python (grid trading, orchestration) ; stratégies TradingView en Pine Script.
+        Suivi régulier des performances face à un benchmark.
+      en: |-
+        Design and operation of trading strategies on indices and crypto, with structured risk management (exposure, sizing, loss control).
+        Execution automated with Node.js/NestJS services and Python tools (grid trading, orchestration); TradingView strategies in Pine Script.
+        Regular performance tracking against a benchmark.
+
+# Printed on the PDF, the web page and GitHub. Not on LinkedIn.
+open_source:
+  - name: prompt-library
+    url: https://github.com/thibaultyou/prompt-library
+    description:
+      fr: "Bibliothèque de prompts IA avec CLI, métadonnées automatisées et exécution en CI (TypeScript, 100+ étoiles)."
+      en: "AI prompt library with CLI, automated metadata and CI runs (TypeScript, 100+ stars)."
+  - name: tradingview-alerts-processor
+    url: https://github.com/thibaultyou/tradingview-alerts-processor
+    description:
+      fr: "Service qui exécute des alertes TradingView sur des plateformes d'échange crypto (TypeScript, 80+ étoiles, archivé)."
+      en: "Service executing TradingView alerts on crypto exchanges (TypeScript, 80+ stars, archived)."
+  - name: prompt-blueprint
+    url: https://github.com/thibaultyou/prompt-blueprint
+    description:
+      fr: "Bonnes pratiques et méta-prompts de prompt engineering, prêts pour la production."
+      en: "Prompt engineering best practices and production-ready meta-prompts."
+
+skills:
+  - label: { fr: "Langages", en: "Languages" }
+    items: { fr: "TypeScript, Python, Kotlin, Java, SQL", en: "TypeScript, Python, Kotlin, Java, SQL" }
+  - label: { fr: "Backend", en: "Backend" }
+    items:
+      fr: "Node.js, NestJS, GraphQL, Spring Boot, FastAPI, microservices, event-driven, serverless"
+      en: "Node.js, NestJS, GraphQL, Spring Boot, FastAPI, microservices, event-driven, serverless"
+  - label: { fr: "Frontend", en: "Frontend" }
+    items:
+      fr: "React, Tailwind CSS, design systems (Atomic Design), web components"
+      en: "React, Tailwind CSS, design systems (Atomic Design), web components"
+  - label: { fr: "Cloud/Infra", en: "Cloud/Infra" }
+    items:
+      fr: "AWS, GCP, Kubernetes, Docker, Infrastructure as Code (Terraform)"
+      en: "AWS, GCP, Kubernetes, Docker, Infrastructure as Code (Terraform)"
+  - label: { fr: "Data/IA", en: "Data/AI" }
+    items:
+      fr: "Agents LLM, RAG, LangChain, MCP, evals (LLM-as-judge), prompt engineering, ETL"
+      en: "LLM agents, RAG, LangChain, MCP, evals (LLM-as-judge), prompt engineering, ETL"
+  - label: { fr: "Fiabilité/Delivery", en: "Reliability/Delivery" }
+    items:
+      fr: "CI/CD (GitHub Actions, GitLab CI), observabilité (Datadog, Grafana), tests end-to-end (Playwright), culture SLO/SLA"
+      en: "CI/CD (GitHub Actions, GitLab CI), observability (Datadog, Grafana), end-to-end tests (Playwright), SLO/SLA culture"
+  - label: { fr: "Leadership", en: "Leadership" }
+    items:
+      fr: "Ownership technique, mentoring, Agile/Scrum (PSM II), bilingue FR/EN"
+      en: "Technical ownership, mentoring, Agile/Scrum (PSM II), bilingual FR/EN"
+
+education:
+  - school: "ESIEE Paris"
+    location: { fr: "Noisy-le-Grand, France", en: "Noisy-le-Grand, France" }
+    degree:
+      fr: "Diplôme d'ingénieur en informatique (en apprentissage)"
+      en: "Diplôme d'ingénieur (MSc-level engineering degree) in Computer Science, work-study program"
+    start: "2014"
+    end: "2017"
+
+certifications:
+  - { name: "Professional Scrum Master II (PSM II)", issuer: "Scrum.org", year: "2024" }
+  - { name: "Professional Scrum Master I (PSM I)", issuer: "Scrum.org", year: "2019" }
+
+languages:
+  - name: { fr: "Français", en: "French" }
+    level: { fr: "langue maternelle", en: "native" }
+  - name: { fr: "Anglais", en: "English" }
+    level: { fr: "capacité professionnelle complète", en: "full professional proficiency" }
+
+# LinkedIn Skills section: `add` is appended, `remove` is deleted, `top` is pinned first.
+linkedin_skills:
+  top: ["TypeScript", "React.js", "Node.js", "Large Language Models (LLM)", "Amazon Web Services (AWS)"]
+  remove: ["Trading", "Pinescript", "Analyse technique", "ChatGPT"]
+  add:
+    - React.js
+    - Node.js
+    - NestJS
+    - GraphQL
+    - PostgreSQL
+    - Redis
+    - Kubernetes
+    - Docker
+    - Terraform
+    - Google Cloud Platform (GCP)
+    - Amazon ECS
+    - Amazon DynamoDB
+    - CI/CD
+    - GitHub Actions
+    - GitLab CI
+    - Datadog
+    - Microservices
+    - Event-Driven Architecture
+    - Apache Kafka
+    - RabbitMQ
+    - Spring Boot
+    - Large Language Models (LLM)
+    - Retrieval-Augmented Generation (RAG)
+    - AI Agents
+    - Generative AI
+    - Model Context Protocol (MCP)
+    - Software Architecture
+    - Full-Stack Development
+    - Test Automation
+    - Playwright
+    - Tailwind CSS
+    - Technical Leadership
+    - Infrastructure as Code (IaC)
+    - Observability
+    - REST APIs

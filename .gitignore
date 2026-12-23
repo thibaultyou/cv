@@ -1,0 +1,5 @@
+dist/
+out/
+tmp/
+forbidden.local
+.DS_Store
