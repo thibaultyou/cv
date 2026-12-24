@@ -12,6 +12,7 @@ My CV as code: one YAML source, rendered to two PDFs, a web page and a Markdown 
 |---|---|
 | `cv.yaml` | The single source. Every text is a `{fr, en}` pair. Per role, `cv` is what the PDF prints and `linkedin` is the long form. |
 | `template.typ` | The [Typst](https://typst.app) template of the PDF, set in New Computer Modern. |
+| `og.typ` | The template of the link preview image of the page, 1200 x 630 px. |
 | `build.mjs` | Validates the source, then renders `dist/` (the published site) and `out/` (the LinkedIn text blocks, never published). |
 | `.github/workflows/pages.yml` | Builds and deploys `dist/` to GitHub Pages on every push to `main`. |
 

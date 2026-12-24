@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Validates cv.yaml, then renders everything derived from it:
-//   dist/  the published site: both PDFs, the web page per language, Markdown copies, llms.txt
+//   dist/  the published site: both PDFs, the web page per language and its link preview image, Markdown copies, llms.txt
 //   out/   the LinkedIn text blocks, never published
 // Typst parses the YAML for every output, so there is one parser and no npm dependency.
 import { execFileSync } from 'node:child_process';
@@ -49,6 +49,7 @@ const typst = (...args) => execFileSync('typst', args, { encoding: 'utf8' });
 const cv = JSON.parse(typst('eval', 'yaml("cv.yaml")'));
 const { person } = cv;
 const pdfName = (lang) => `thibault-you-cv-${lang}.pdf`;
+const previewName = (lang) => `og.${lang}.png`;
 const pageUrl = (lang) => (lang === 'en' ? SITE : `${SITE}fr/`);
 
 const date = (value, lang) => {
@@ -233,6 +234,9 @@ ${LANGS.map((code) => `<link rel="alternate" hreflang="${code}" href="${pageUrl(
 <meta property="og:title" content="${escape(`${person.name} – ${person.job_title[lang]}`)}">
 <meta property="og:description" content="${escape(person.summary[lang])}">
 <meta property="og:url" content="${pageUrl(lang)}">
+<meta property="og:image" content="${SITE}${previewName(lang)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <script type="application/ld+json">${JSON.stringify(jsonLd(lang)).replace(/</g, '\\u003c')}</script>
 <style>${STYLE}</style>
 </head>
@@ -351,6 +355,7 @@ for (const lang of LANGS) {
 		process.exit(1);
 	}
 	typst('compile', ...input, 'template.typ', `dist/${pdfName(lang)}`);
+	typst('compile', ...input, '--ppi', '72', 'og.typ', `dist/${previewName(lang)}`);
 	writeFileSync(lang === 'en' ? 'dist/index.html' : 'dist/fr/index.html', html(lang));
 	writeFileSync(`dist/cv.${lang}.md`, markdown(lang));
 	writeFileSync(`out/linkedin.${lang}.md`, linkedin(lang));
