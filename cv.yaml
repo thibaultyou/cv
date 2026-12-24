@@ -781,6 +781,141 @@ linkedin_only:
           fr: "Agile, Scrum, Lean, Software Craftsmanship, Docker, CI/CD, DevOps"
           en: "Agile, Scrum, Lean, Software Craftsmanship, Docker, CI/CD, DevOps"
 
+  - company: "Renault-Nissan-Mitsubishi"
+    location: { fr: "Paris, France", en: "Paris, France" }
+    contract: { fr: "Alternance · Sur site", en: "Apprenticeship · On-site" }
+    roles:
+      - title:
+          fr: "Ingénieur logiciel (alternance)"
+          en: "Software Engineer (Apprenticeship)"
+        start: "2014-09"
+        end: "2017-09"
+        linkedin:
+          - fr: >-
+              Développé des applications internes pour le cycle de développement automobile :
+              front (Java/Bootstrap) et services applicatifs en Java, C#/.NET et Node.js selon
+              les composants.
+            en: >-
+              Built internal applications for the vehicle development cycle: front end
+              (Java/Bootstrap) and application services in Java, C#/.NET and Node.js depending
+              on the component.
+          - fr: >-
+              Conçu et livré EMSET, un outil permettant de packager et tester des fragments de
+              code destinés aux capteurs et composants des calculateurs moteur (ECU).
+            en: >-
+              Designed and delivered EMSET, a tool to package and test code fragments for the
+              sensors and components of engine control units (ECU).
+          - fr: >-
+              Optimisé le pipeline de release/recette : réduction d'un processus de plusieurs
+              jours à ~10 minutes via automatisation et standardisation des étapes.
+            en: >-
+              Optimized the release/acceptance pipeline: a multi-day process cut to ~10 minutes
+              through automation and standardized steps.
+          - fr: >-
+              Développé et maintenu des services backend évolutifs ; administration et
+              optimisation de bases Oracle (requêtes, schémas, performance).
+            en: >-
+              Built and maintained scalable backend services; administered and optimized Oracle
+              databases (queries, schemas, performance).
+          - fr: >-
+              Contribué à la refonte des workflows de développement (industrialisation, qualité)
+              et à l'amélioration de l'efficacité des équipes.
+            en: >-
+              Contributed to the overhaul of development workflows (industrialization, quality)
+              and to better team efficiency.
+          - fr: >-
+              Travaillé au sein d'équipes distribuées : coordination, partage de connaissances
+              et amélioration continue.
+            en: >-
+              Worked within distributed teams: coordination, knowledge sharing and continuous
+              improvement.
+        tech:
+          fr: "Java, C#/.NET, Node.js, JavaScript, Oracle, Bootstrap, automatisation/tests"
+          en: "Java, C#/.NET, Node.js, JavaScript, Oracle, Bootstrap, automation/testing"
+
+  - company: "Agence française pour la biodiversité"
+    location: { fr: "Vincennes, France", en: "Vincennes, France" }
+    contract: { fr: "Stage · Hybride", en: "Internship · Hybrid" }
+    roles:
+      - title:
+          fr: "Stagiaire ingénieur logiciel (robotique / géospatial)"
+          en: "Software Engineering Intern (Robotics / Geospatial)"
+        start: "2017-01"
+        end: "2017-03"
+        linkedin:
+          - fr: >-
+              Développé des applications Java et Python pour automatiser les relevés de
+              positionnement d'un drone subaquatique BlueROV2, réduisant les erreurs humaines et
+              améliorant l'efficacité opérationnelle.
+            en: >-
+              Built Java and Python applications to automate the position surveys of a BlueROV2
+              underwater drone, reducing human error and improving operational efficiency.
+          - fr: >-
+              Intégré des capteurs RTK pour améliorer la précision de localisation, atteignant
+              une erreur d'environ 50 cm.
+            en: >-
+              Integrated RTK sensors to improve positioning accuracy, reaching an error of about
+              50 cm.
+          - fr: >-
+              Implémenté une centrale inertielle (IMU) pour corriger la position en plongée et
+              fiabiliser les données collectées.
+            en: >-
+              Implemented an inertial measurement unit (IMU) to correct the position while
+              diving and make the collected data reliable.
+          - fr: >-
+              Conçu un pipeline d'envoi et de visualisation temps réel des données de
+              positionnement dans QGIS, facilitant le suivi et l'analyse géospatiale.
+            en: >-
+              Designed a pipeline sending and displaying positioning data in real time in QGIS,
+              easing geospatial tracking and analysis.
+          - fr: >-
+              Contribué à améliorer la précision et à réduire le temps des opérations de
+              cartographie sous-marine par rapport aux méthodes existantes.
+            en: >-
+              Helped improve the accuracy and cut the duration of underwater mapping operations
+              compared with existing methods.
+        tech:
+          fr: "Java, Python, RTK, IMU, QGIS, robotique/géospatial"
+          en: "Java, Python, RTK, IMU, QGIS, robotics/geospatial"
+
+  - company: "Thales"
+    location: { fr: "Rungis, France", en: "Rungis, France" }
+    contract: { fr: "Stage · Sur site", en: "Internship · On-site" }
+    roles:
+      - title:
+          fr: "Stagiaire intégration réseau"
+          en: "Network Integration Intern"
+        start: "2014-05"
+        end: "2014-07"
+        linkedin:
+          - fr: >-
+              Installé et câblé des équipements réseau et participé à la réorganisation d'une
+              ferme de serveurs pour améliorer l'efficacité opérationnelle.
+            en: >-
+              Installed and cabled network equipment and took part in reorganizing a server farm
+              to improve operational efficiency.
+          - fr: >-
+              Produit des cartographies réseau détaillées (Visio) pour fiabiliser
+              l'exploitation, le diagnostic et la planification d'évolutions.
+            en: >-
+              Produced detailed network maps (Visio) to make operations, diagnosis and change
+              planning more reliable.
+          - fr: >-
+              Développé des scripts shell d'automatisation pour la réinstallation de systèmes
+              d'exploitation et réduire le temps de maintenance.
+            en: >-
+              Wrote shell automation scripts to reinstall operating systems and cut maintenance
+              time.
+          - fr: >-
+              Mis en place des solutions d'accès à distance pour faciliter la gestion et la
+              maintenance proactive de l'infrastructure.
+            en: >-
+              Set up remote access solutions to ease management and proactive maintenance of the
+              infrastructure.
+        tech:
+          fr: "réseaux, scripts shell, Visio, exploitation des systèmes"
+          en: "networking, shell scripting, Visio, systems operations"
+
 # LinkedIn Projects section. No repository link by choice.
 linkedin_projects:
   - name:
